@@ -1,21 +1,21 @@
 {
  "page": "jobs",
- "count": 69,
- "new": 4,
- "updated": "2026-12-19",
+ "count": 71,
+ "new": 3,
+ "updated": "2026-12-20",
  "by": {
   "sector": {
-   "private": 69
+   "private": 71
   },
   "topic": {
-   "cybersecurity": 29,
+   "cybersecurity": 31,
    "cloud": 25,
    "devsecops": 2,
    "devops": 25
   },
   "region": {
    "morocco": 24,
-   "remote": 45
+   "remote": 47
   }
  }
 }
